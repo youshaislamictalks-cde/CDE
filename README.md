@@ -65,6 +65,8 @@ Investigating Netflix Movies and Guest Stars in The Office.
 
 ## 🌱 Always Learning, Always Growing!
 
+![Yousha Ubaid](banner.png)
+
 
 ---
 
